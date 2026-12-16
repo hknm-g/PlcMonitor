@@ -209,7 +209,7 @@ public partial class Form1 : Form
 
             if (d.Temperature > 60)
                 AddAlarm($"[警告] 温度过高 {d.Temperature:F1} ℃");
-            if (d.Pressure > 2.2)
+            if (d.Pressure > 3)
                 AddAlarm($"[警告] 压力过高 {d.Pressure:F2} MPa");
         }
         catch (Exception ex)
